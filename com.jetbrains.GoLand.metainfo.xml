@@ -224,6 +224,10 @@ If you prefer an interactive approach to learning, complete the What&#39;s New i
   <developer_name>JetBrains s.r.o.</developer_name>
   <screenshots>
     <screenshot>
+      <image type="source">https://resources.jetbrains.com/storage/products/goland/img/overview/hero-image.png</image>
+      <caption>One place to run agents and verify their work, with jetbrains air</caption>
+    </screenshot>
+    <screenshot>
       <image type="source">https://www.jetbrains.com/_assets/rr/configure-how-you-work-DTYPtQ8a.png</image>
       <caption>Configure how you work</caption>
     </screenshot>

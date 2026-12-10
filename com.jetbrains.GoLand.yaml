@@ -63,16 +63,16 @@ modules:
       - cat idea.properties | tee -a ${FLATPAK_DEST}/bin/idea.properties
     sources:
       - type: file
-        url: https://download.jetbrains.com/go/goland-2026.3.0.1.tar.gz
-        sha256: 69a4c31fc570b5054e2b848117ca4fd279a8014a1c8550a5a065996ab3964e35
+        url: https://download.jetbrains.com/go/goland-2026.3.1.tar.gz
+        sha256: afdb9cbb37e67cf234ff54f202dde6c575590466bc75e9ecdaf16e6d72a460dd
         only-arches: [x86_64]
         x-checker-data:
           type: jetbrains
           code: GO
         dest-filename: goland.tar.gz
       - type: file
-        url: https://download.jetbrains.com/go/goland-2026.3.0.1-aarch64.tar.gz
-        sha256: bb75db225ebd2c9e7e027153d3524ce87698ec6873aa162dcbcd342b3db183fe
+        url: https://download.jetbrains.com/go/goland-2026.3.1-aarch64.tar.gz
+        sha256: 6dd2f3412de638536397c206257526e9a3b026344d300cce00c75b8a12adb7df
         only-arches: [aarch64]
         x-checker-data:
           type: jetbrains

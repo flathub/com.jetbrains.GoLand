@@ -1,240 +1,252 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-	<id>com.jetbrains.GoLand</id>
-	<metadata_license>CC-BY-SA</metadata_license>
-	<name>GoLand</name>
-	<summary>Capable and Ergonomic Go IDE</summary>
-	<description>
-		<p>GoLand is a cross-platform IDE built specially for Go developers</p>
-		<p>
-      		GoLand is available for a free 30-day evaluation. Monthly and yearly subscription options are
-      		available for companies and individual users.
-    	</p>
-		<p>
-			If you want to use the Go installation of your system, flatpak mounts your root directory into /var/run/host .
-			You can set your GOROOT accordingly (e.g. /var/run/host/usr/lib/go).
-		</p>
-	</description>
-	<url type="homepage">http://www.jetbrains.com/go/</url>
-	<url type="bugtracker">https://youtrack.jetbrains.com/</url>
-	<url type="help">https://www.jetbrains.com/help/go/</url>
-	<launchable type="desktop-id">com.jetbrains.GoLand.desktop</launchable>
-	<releases>
-		<release version="2026.3" date="2026-11-05">
-			<url type="details">https://youtrack.jetbrains.com/articles/GO-A-231736104</url>
-			<description></description>
-		</release>
-		<release version="2026.2.4" date="2026-10-30">
-			<description/>
-		</release>
-		<release version="2026.2.3" date="2026-09-16">
-			<description/>
-		</release>
-		<release version="2026.2.2" date="2026-09-03">
-			<description/>
-		</release>
-		<release version="2026.2.1" date="2026-08-10">
-			<description/>
-		</release>
-		<release version="2026.2.0.1" date="2026-07-24">
-			<description/>
-		</release>
-		<release version="2026.1.4" date="2026-07-02">
-			<description/>
-		</release>
-		<release version="2026.1.3" date="2026-06-10">
-			<description/>
-		</release>
-		<release version="2026.1.2" date="2026-05-15">
-			<description/>
-		</release>
-		<release version="2026.1.1" date="2026-04-23">
-			<description/>
-		</release>
-		<release version="2026.1" date="2026-03-26">
-			<description/>
-		</release>
-		<release version="2025.3.3" date="2026-02-19">
-			<description/>
-		</release>
-		<release version="2025.3.2" date="2026-02-09">
-			<description/>
-		</release>
-		<release version="2025.3.1" date="2026-01-08">
-			<description/>
-		</release>
-		<release version="2025.3" date="2025-12-08">
-			<description/>
-		</release>
-		<release version="2025.2.5" date="2025-11-28">
-			<description/>
-		</release>
-		<release version="2025.2.4" date="2025-10-24">
-			<description/>
-		</release>
-		<release version="2025.2.3" date="2025-10-03">
-			<description/>
-		</release>
-		<release version="2025.2.1.2" date="2025-09-11">
-			<description/>
-		</release>
-		<release version="2025.2.1" date="2025-09-03">
-			<description/>
-		</release>
-		<release version="2025.2.0.1" date="2025-08-18">
-			<description/>
-		</release>
-		<release version="2025.2" date="2025-08-05">
-			<description>
-				<p><em>Interprocedural nil dereference analysis</em></p>
-				<p>The new interprocedural analysis helps identify potential nil pointer issues earlier. It tracks how nil values move through functions, files, and packages, so you can address possible problems before they surface in production.</p>
-				<p><em>Non-blocking Welcome screen</em></p>
-				<p>The Welcome screen now opens in a tab, allowing immediate access to tools like the terminal, Kubernetes, the HTTP Client, Docker, and databases, without needing to open a project. You can also work with standalone files or start something new right away.</p>
-				<p><em>Smarter endpoint discovery and request generation</em></p>
-				<p>The Endpoints tool window now fully supports the new pattern syntax in net/http.ServeMux, including method-based and wildcard routes like GET /task/{id}/. HTTP methods are displayed next to each endpoint for added clarity. HTTP method detection and autocompletion have been improved to make generating requests easier, with support for the standard net/http package and frameworks like Chi, Gin, and Gorilla.</p>
-				<p><em>Junie updates</em></p>
-				<p>Junie, the coding agent by JetBrains, is now significantly faster, includes MCP support, supports remote development, and is fully integrated with GitHub (Early Access Program-only).</p>
-				<p><em>AI Assistant updates</em></p>
-				<p>JetBrains AI Assistant now delivers smarter code completion across all supported languages, comes with expanded support for additional file types like SQL, and offers greater flexibility for connecting local models. Improved context awareness and project rules ensure our AI follows your project's standards.</p>
-			</description>
-			<url>https://go.jetbrains.com/dc/k2oLQLl4sOXaMfj4PBQzO5d6C7393Kgubncq91CjUw_a0ka14NlXdYjbbysrFj83Hy12aIviuNQJ56WOMOCHD33gzFDYugn-qtS-GkqlKefOb6_6ZTFUeJl8kJETkCNAwQ1i88rdkj9N8twFl62F2CrhZxNR8NcY7dnMzCJM0kztIQBrEOPY4zIKLgxP7_WgyLkbO6U_3ZY984q_nmM4qutKZwn02RtQKeX197IvqMAaSfuvaqFQhoLIjNTNPDH13fwxf2IfcDK1EXUMYov1dA==/NDI2LVFWRC0xMTQAAAGcGjd6ZxcZHbmggNg1NR0NQeT0UEzisXB56XYcoNbni6Zkt23ZOuF-C4LNcdBzzxz3CySMQHc=</url>
-		</release>
-		<release version="2025.1.3" date="2025-06-23">
-			<description/>
-		</release>
-		<release version="2025.1.2" date="2025-06-05">
-			<description/>
-		</release>
-		<release version="2025.1.1" date="2025-05-12">
-			<description/>
-		</release>
-		<release version="2025.1" date="2025-04-16">
-			<description/>
-		</release>
-		<release version="2024.3.5" date="2025-03-13">
-			<description/>
-		</release>
-		<release version="2024.3.4" date="2025-02-28">
-			<description/>
-		</release>
-		<release version="2024.3.3" date="2025-02-13">
-			<description/>
-		</release>
-		<release version="2024.3.2.1" date="2025-01-24">
-			<description/>
-		</release>
-		<release version="2024.3.1" date="2024-12-12">
-			<description/>
-		</release>
-		<release version="2024.3" date="2024-11-14">
-			<description/>
-		</release>
-		<release version="2024.2.3" date="2024-09-26">
-			<description/>
-		</release>
-		<release version="2024.2" date="2024-08-07">
-      <description/>
+  <id>com.jetbrains.GoLand</id>
+  <metadata_license>CC-BY-SA</metadata_license>
+  <name>GoLand</name>
+  <summary>Capable and Ergonomic Go IDE</summary>
+  <description>
+    <p>GoLand is a cross-platform IDE built specially for Go developers</p>
+    <p>GoLand is available for a free 30-day evaluation. Monthly and yearly subscription options are
+      &#x9;&#x9;available for companies and individual users.</p>
+    <p>If you want to use the Go installation of your system, flatpak mounts your root directory into /var/run/host .
+&#x9;&#x9;&#x9;You can set your GOROOT accordingly (e.g. /var/run/host/usr/lib/go).</p>
+  </description>
+  <url type="homepage">http://www.jetbrains.com/go/</url>
+  <url type="bugtracker">https://youtrack.jetbrains.com/</url>
+  <url type="help">https://www.jetbrains.com/help/go/</url>
+  <launchable type="desktop-id">com.jetbrains.GoLand.desktop</launchable>
+  <releases>
+    <release version="2026.3" date="2026-11-05">
+      <url type="details">https://youtrack.jetbrains.com/articles/GO-A-231736104</url>
+      <description></description>
     </release>
-		<release version="2024.1.5" date="2024-08-06">
-			<description/>
-		</release>
-		<release version="2024.1.4" date="2024-06-20">
-			<description/>
-		</release>
-		<release version="2024.1.3" date="2024-06-10">
-			<description/>
-		</release>
-		<release version="2024.1.2" date="2024-05-23">
-			<description/>
-		</release>
-		<release version="2024.1.1" date="2024-04-30"/>
-		<release version="2024.1" date="2024-04-04"/>
-		<release version="2023.3.6" date="2024-03-21"/>
-		<release version="2023.3.5" date="2024-03-12"/>
-		<release version="2023.3.4" date="2024-02-14"/>
-		<release version="2023.3.3" date="2024-01-26"/>
-		<release version="2023.3.2" date="2023-12-20"/>
-		<release version="2023.3.1" date="2023-12-12"/>
-		<release version="2023.3" date="2023-12-06"/>
-		<release version="2023.2.5" date="2023-11-15"/>
-		<release version="2023.2.4" date="2023-10-27"/>
-		<release version="2023.2.3" date="2023-10-12"/>
-		<release version="2023.2.2" date="2023-09-14"/>
-		<release version="2023.2.1" date="2023-08-28"/>
-		<release version="2023.2" date="2023-07-27"/>
-		<release version="2023.1.4" date="2023-07-12"/>
-		<release version="2023.1.3" date="2023-06-21"/>
-		<release version="2023.1.2" date="2023-05-17"/>
-		<release version="2023.1.1" date="2023-05-03"/>
-		<release version="2023.1" date="2023-04-03"/>
-		<release version="2022.3.4" date="2023-03-24"/>
-		<release version="2022.3.3" date="2023-03-09"/>
-		<release version="2022.3.2" date="2023-01-30"/>
-		<release version="2022.3.1" date="2022-12-21"/>
-		<release version="2022.3" date="2022-12-01"/>
-		<release version="2022.2.5" date="2022-11-22"/>
-		<release version="2022.2.4" date="2022-10-12"/>
-		<release version="2022.2.3" date="2022-09-16"/>
-		<release version="2022.2.2" date="2022-08-17"/>
-		<release version="2022.2.1" date="2022-08-09"/>
-		<release version="2022.2" date="2022-07-28"/>
-		<release version="2022.1.4" date="2022-07-20"/>
-		<release version="2022.1.3" date="2022-06-22"/>
-		<release version="2022.1.2" date="2022-06-02"/>
-		<release version="2022.1.1" date="2022-05-13"/>
-		<release version="2022.1" date="2022-04-14"/>
-		<release version="2021.3.4" date="2022-03-16"/>
-		<release version="2021.3.3" date="2022-01-28"/>
-		<release version="2021.3.2" date="2021-12-30">
-			<url>https://youtrack.jetbrains.com/articles/GO-A-23/GoLand-2021.3.2-(213.6461.81-build)-Release-Notes</url>
-			<description>
-<p>GoLand 2021.3 has native support for Go projects in WSL, the Inline Function refactoring, and support for remote development in Beta mode.
+    <release version="2026.2.4" date="2026-10-30">
+      <description></description>
+    </release>
+    <release version="2026.2.3" date="2026-09-16">
+      <description></description>
+    </release>
+    <release version="2026.2.2" date="2026-09-03">
+      <description></description>
+    </release>
+    <release version="2026.2.1" date="2026-08-10">
+      <description></description>
+    </release>
+    <release version="2026.2.0.1" date="2026-07-24">
+      <description></description>
+    </release>
+    <release version="2026.1.4" date="2026-07-02">
+      <description></description>
+    </release>
+    <release version="2026.1.3" date="2026-06-10">
+      <description></description>
+    </release>
+    <release version="2026.1.2" date="2026-05-15">
+      <description></description>
+    </release>
+    <release version="2026.1.1" date="2026-04-23">
+      <description></description>
+    </release>
+    <release version="2026.1" date="2026-03-26">
+      <description></description>
+    </release>
+    <release version="2025.3.3" date="2026-02-19">
+      <description></description>
+    </release>
+    <release version="2025.3.2" date="2026-02-09">
+      <description></description>
+    </release>
+    <release version="2025.3.1" date="2026-01-08">
+      <description></description>
+    </release>
+    <release version="2025.3" date="2025-12-08">
+      <description></description>
+    </release>
+    <release version="2025.2.5" date="2025-11-28">
+      <description></description>
+    </release>
+    <release version="2025.2.4" date="2025-10-24">
+      <description></description>
+    </release>
+    <release version="2025.2.3" date="2025-10-03">
+      <description></description>
+    </release>
+    <release version="2025.2.1.2" date="2025-09-11">
+      <description></description>
+    </release>
+    <release version="2025.2.1" date="2025-09-03">
+      <description></description>
+    </release>
+    <release version="2025.2.0.1" date="2025-08-18">
+      <description></description>
+    </release>
+    <release version="2025.2" date="2025-08-05">
+      <description>
+        <p>
+          <em>Interprocedural nil dereference analysis</em>
+        </p>
+        <p>The new interprocedural analysis helps identify potential nil pointer issues earlier. It tracks how nil values move through functions, files, and packages, so you can address possible problems before they surface in production.</p>
+        <p>
+          <em>Non-blocking Welcome screen</em>
+        </p>
+        <p>The Welcome screen now opens in a tab, allowing immediate access to tools like the terminal, Kubernetes, the HTTP Client, Docker, and databases, without needing to open a project. You can also work with standalone files or start something new right away.</p>
+        <p>
+          <em>Smarter endpoint discovery and request generation</em>
+        </p>
+        <p>The Endpoints tool window now fully supports the new pattern syntax in net/http.ServeMux, including method-based and wildcard routes like GET /task/{id}/. HTTP methods are displayed next to each endpoint for added clarity. HTTP method detection and autocompletion have been improved to make generating requests easier, with support for the standard net/http package and frameworks like Chi, Gin, and Gorilla.</p>
+        <p>
+          <em>Junie updates</em>
+        </p>
+        <p>Junie, the coding agent by JetBrains, is now significantly faster, includes MCP support, supports remote development, and is fully integrated with GitHub (Early Access Program-only).</p>
+        <p>
+          <em>AI Assistant updates</em>
+        </p>
+        <p>JetBrains AI Assistant now delivers smarter code completion across all supported languages, comes with expanded support for additional file types like SQL, and offers greater flexibility for connecting local models. Improved context awareness and project rules ensure our AI follows your project&#39;s standards.</p>
+      </description>
+      <url>https://go.jetbrains.com/dc/k2oLQLl4sOXaMfj4PBQzO5d6C7393Kgubncq91CjUw_a0ka14NlXdYjbbysrFj83Hy12aIviuNQJ56WOMOCHD33gzFDYugn-qtS-GkqlKefOb6_6ZTFUeJl8kJETkCNAwQ1i88rdkj9N8twFl62F2CrhZxNR8NcY7dnMzCJM0kztIQBrEOPY4zIKLgxP7_WgyLkbO6U_3ZY984q_nmM4qutKZwn02RtQKeX197IvqMAaSfuvaqFQhoLIjNTNPDH13fwxf2IfcDK1EXUMYov1dA==/NDI2LVFWRC0xMTQAAAGcGjd6ZxcZHbmggNg1NR0NQeT0UEzisXB56XYcoNbni6Zkt23ZOuF-C4LNcdBzzxz3CySMQHc=</url>
+    </release>
+    <release version="2025.1.3" date="2025-06-23">
+      <description></description>
+    </release>
+    <release version="2025.1.2" date="2025-06-05">
+      <description></description>
+    </release>
+    <release version="2025.1.1" date="2025-05-12">
+      <description></description>
+    </release>
+    <release version="2025.1" date="2025-04-16">
+      <description></description>
+    </release>
+    <release version="2024.3.5" date="2025-03-13">
+      <description></description>
+    </release>
+    <release version="2024.3.4" date="2025-02-28">
+      <description></description>
+    </release>
+    <release version="2024.3.3" date="2025-02-13">
+      <description></description>
+    </release>
+    <release version="2024.3.2.1" date="2025-01-24">
+      <description></description>
+    </release>
+    <release version="2024.3.1" date="2024-12-12">
+      <description></description>
+    </release>
+    <release version="2024.3" date="2024-11-14">
+      <description></description>
+    </release>
+    <release version="2024.2.3" date="2024-09-26">
+      <description></description>
+    </release>
+    <release version="2024.2" date="2024-08-07">
+      <description></description>
+    </release>
+    <release version="2024.1.5" date="2024-08-06">
+      <description></description>
+    </release>
+    <release version="2024.1.4" date="2024-06-20">
+      <description></description>
+    </release>
+    <release version="2024.1.3" date="2024-06-10">
+      <description></description>
+    </release>
+    <release version="2024.1.2" date="2024-05-23">
+      <description></description>
+    </release>
+    <release version="2024.1.1" date="2024-04-30"></release>
+    <release version="2024.1" date="2024-04-04"></release>
+    <release version="2023.3.6" date="2024-03-21"></release>
+    <release version="2023.3.5" date="2024-03-12"></release>
+    <release version="2023.3.4" date="2024-02-14"></release>
+    <release version="2023.3.3" date="2024-01-26"></release>
+    <release version="2023.3.2" date="2023-12-20"></release>
+    <release version="2023.3.1" date="2023-12-12"></release>
+    <release version="2023.3" date="2023-12-06"></release>
+    <release version="2023.2.5" date="2023-11-15"></release>
+    <release version="2023.2.4" date="2023-10-27"></release>
+    <release version="2023.2.3" date="2023-10-12"></release>
+    <release version="2023.2.2" date="2023-09-14"></release>
+    <release version="2023.2.1" date="2023-08-28"></release>
+    <release version="2023.2" date="2023-07-27"></release>
+    <release version="2023.1.4" date="2023-07-12"></release>
+    <release version="2023.1.3" date="2023-06-21"></release>
+    <release version="2023.1.2" date="2023-05-17"></release>
+    <release version="2023.1.1" date="2023-05-03"></release>
+    <release version="2023.1" date="2023-04-03"></release>
+    <release version="2022.3.4" date="2023-03-24"></release>
+    <release version="2022.3.3" date="2023-03-09"></release>
+    <release version="2022.3.2" date="2023-01-30"></release>
+    <release version="2022.3.1" date="2022-12-21"></release>
+    <release version="2022.3" date="2022-12-01"></release>
+    <release version="2022.2.5" date="2022-11-22"></release>
+    <release version="2022.2.4" date="2022-10-12"></release>
+    <release version="2022.2.3" date="2022-09-16"></release>
+    <release version="2022.2.2" date="2022-08-17"></release>
+    <release version="2022.2.1" date="2022-08-09"></release>
+    <release version="2022.2" date="2022-07-28"></release>
+    <release version="2022.1.4" date="2022-07-20"></release>
+    <release version="2022.1.3" date="2022-06-22"></release>
+    <release version="2022.1.2" date="2022-06-02"></release>
+    <release version="2022.1.1" date="2022-05-13"></release>
+    <release version="2022.1" date="2022-04-14"></release>
+    <release version="2021.3.4" date="2022-03-16"></release>
+    <release version="2021.3.3" date="2022-01-28"></release>
+    <release version="2021.3.2" date="2021-12-30">
+      <url>https://youtrack.jetbrains.com/articles/GO-A-23/GoLand-2021.3.2-(213.6461.81-build)-Release-Notes</url>
+      <description>
+        <p>GoLand 2021.3 has native support for Go projects in WSL, the Inline Function refactoring, and support for remote development in Beta mode.
 Starting from this version, gofmt on save is enabled by default. GoLand 2021.3 has some improvements for the debugger, such as Delve for ARM64, the Show Types option, and more.
 There are two new postfixes for converting strings to numbers, a new template for table tests with testify assertions and better completion for values in struct tags.
 As usual, the new GoLand version brings web development enhancements and a variety of new features for working with databases.
-If you prefer an interactive approach to learning, complete the What's New in GoLand 2021.3 tutorial from the Welcome screen.</p>
-			</description>
-		</release>
-		<release version="2021.3.1" date="2021-12-20"/>
-		<release version="2021.3" date="2021-12-02"/>
-		<release version="2021.2.4" date="2021-10-21"/>
-		<release version="2021.2.3" date="2021-09-15"/>
-		<release version="2021.2.2" date="2021-09-01"/>
-		<release version="2021.2.1" date="2021-08-20"/>
-		<release version="2021.2" date="2021-07-29"/>
-		<release version="2021.1.3" date="2021-06-10"/>
-		<release version="2021.1.2" date="2021-05-25"/>
-		<release version="2021.1.1" date="2021-04-22"/>
-		<release version="2021.1" date="2021-04-08"/>
-		<release version="2020.3.4" date="2021-03-16"/>
-		<release version="2020.3.3" date="2021-03-04"/>
-		<release version="2020.3.2" date="2020-01-28"/>
-		<release version="2020.3.1" date="2020-12-30"/>
-		<release version="2020.3" date="2020-12-03"/>
-		<release version="2020.2.3" date="2020-09-17"/>
-		<release version="2020.2.2" date="2020-08-13"/>
-	</releases>
-	<project_license>LicenseRef-proprietary=https://www.jetbrains.com/legal/#terms-and-agreements</project_license>
-	<developer_name>JetBrains s.r.o.</developer_name>
-	<screenshots>
-		<screenshot type="default">
-			<image type="source">https://www.jetbrains.com/go/img/screenshots/1_Code_insight_2_hover.png</image>
-		</screenshot>
-		<screenshot>
-			<image type="source">https://www.jetbrains.com/go/img/screenshots/6_Extensibility.png</image>
-		</screenshot>
-		<screenshot>
-			<image type="source">https://www.jetbrains.com/go/img/screenshots/3_Run_Debug_hover.png</image>
-		</screenshot>
-		<screenshot>
-			<image type="source">https://www.jetbrains.com/go/img/screenshots/7_VCS_hover.png</image>
-		</screenshot>
-		<screenshot>
-			<image type="source">https://www.jetbrains.com/go/features/screenshots/go_completion_2.png</image>
-		</screenshot>
-		<screenshot>
-			<image type="source">https://www.jetbrains.com/go/features/screenshots/go_debugger_1.png</image>
-		</screenshot>
-	</screenshots>
-	<content_rating type="oars-1.1"/>
+If you prefer an interactive approach to learning, complete the What&#39;s New in GoLand 2021.3 tutorial from the Welcome screen.</p>
+      </description>
+    </release>
+    <release version="2021.3.1" date="2021-12-20"></release>
+    <release version="2021.3" date="2021-12-02"></release>
+    <release version="2021.2.4" date="2021-10-21"></release>
+    <release version="2021.2.3" date="2021-09-15"></release>
+    <release version="2021.2.2" date="2021-09-01"></release>
+    <release version="2021.2.1" date="2021-08-20"></release>
+    <release version="2021.2" date="2021-07-29"></release>
+    <release version="2021.1.3" date="2021-06-10"></release>
+    <release version="2021.1.2" date="2021-05-25"></release>
+    <release version="2021.1.1" date="2021-04-22"></release>
+    <release version="2021.1" date="2021-04-08"></release>
+    <release version="2020.3.4" date="2021-03-16"></release>
+    <release version="2020.3.3" date="2021-03-04"></release>
+    <release version="2020.3.2" date="2020-01-28"></release>
+    <release version="2020.3.1" date="2020-12-30"></release>
+    <release version="2020.3" date="2020-12-03"></release>
+    <release version="2020.2.3" date="2020-09-17"></release>
+    <release version="2020.2.2" date="2020-08-13"></release>
+  </releases>
+  <project_license>LicenseRef-proprietary=https://www.jetbrains.com/legal/#terms-and-agreements</project_license>
+  <developer_name>JetBrains s.r.o.</developer_name>
+  <screenshots>
+    <screenshot>
+      <image type="source">https://www.jetbrains.com/_assets/rr/configure-how-you-work-DTYPtQ8a.png</image>
+      <caption>Configure how you work</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://www.jetbrains.com/_assets/rr/move-in-parallel-without-losing-context-BXtQfDjX.png</image>
+      <caption>Move in parallel without losing context</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://www.jetbrains.com/_assets/rr/keep-track-of-every-session-Gn_Y_NbD.png</image>
+      <caption>Keep track of every session</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://www.jetbrains.com/_assets/rr/review-and-verify-your-code-works-CPmU5Qr-.png</image>
+      <caption>Review and verify your code works</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://www.jetbrains.com/_assets/rr/project-wide-navigation-nTX2_qpx.png</image>
+      <caption>Project-wide navigation</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://www.jetbrains.com/_assets/rr/resource-leak-analysis-DdgEDk8k.png</image>
+      <caption>Resource leak analysis</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"></content_rating>
 </component>

@@ -223,7 +223,7 @@ If you prefer an interactive approach to learning, complete the What&#39;s New i
   <project_license>LicenseRef-proprietary=https://www.jetbrains.com/legal/#terms-and-agreements</project_license>
   <developer_name>JetBrains s.r.o.</developer_name>
   <screenshots>
-    <screenshot>
+    <screenshot type="default">
       <image type="source">https://resources.jetbrains.com/storage/products/goland/img/overview/hero-image.png</image>
       <caption>One place to run agents and verify their work, with jetbrains air</caption>
     </screenshot>
